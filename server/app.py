@@ -30,9 +30,7 @@ from env import SalesOpsEnv
 from models import Action, ActionType
 from tasks import get_task_ids, get_task_meta
 
-# ---------------------------------------------------------------------------
-# App setup
-# ---------------------------------------------------------------------------
+
 
 app = FastAPI(
     title="SalesOps OpenEnv",
